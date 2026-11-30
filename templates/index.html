@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10131c"><title>حجي.AI</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body><main class="app">
+<header class="topbar"><div class="avatar">ح</div><div><h1>حجي.AI</h1><p id="status">موجود وياك، سولف براحتك</p></div><span class="online"></span></header>
+<section class="intro" id="intro"><div class="mark">🎙️</div><h2>هلا بالغالي!</h2><p>احچي وياي أو اكتب رسالتك</p></section>
+<section id="messages" class="messages" aria-live="polite"></section>
+<div class="composer"><textarea id="message" rows="1" placeholder="اكتب للحجي..."></textarea><button id="mic" class="mic" title="احچي">🎤</button><button id="send" class="send">➤</button></div>
+<footer>نسخة تجريبية محلية • الصوت الحالي من أصوات الجهاز</footer>
+</main><script src="{{ url_for('static', filename='app.js') }}"></script></body></html>
