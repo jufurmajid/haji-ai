@@ -1,0 +1,14 @@
+*{box-sizing:border-box} :root{color-scheme:dark;font-family:system-ui,"Segoe UI",sans-serif}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#202a3b,#10131c 60%);color:#f4f6fb}
+.app{width:min(100%,720px);height:100dvh;margin:auto;display:flex;flex-direction:column;padding:16px}
+.topbar{display:flex;align-items:center;gap:12px;padding:10px 4px 18px;border-bottom:1px solid #ffffff16}
+.avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d5a85c,#805c2b);color:#17120a;font-size:25px;font-weight:800}
+h1{font-size:19px;margin:0 0 3px}.topbar p{font-size:12px;color:#9eabbc;margin:0}.online{width:9px;height:9px;border-radius:50%;background:#55d69a;margin-right:auto}
+.intro{text-align:center;margin:auto 0 12px;color:#cbd4e1}.mark{font-size:38px}.intro h2{font-size:23px;margin:8px 0}.intro p{font-size:14px;color:#9eabbc}
+.messages{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:12px 2px}
+.bubble{max-width:86%;padding:12px 14px;border-radius:18px;line-height:1.7;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.user{align-self:flex-start;background:#314967;border-bottom-left-radius:5px}.assistant{align-self:flex-end;background:#242d3b;border:1px solid #ffffff12;border-bottom-right-radius:5px}.error{border-color:#9c5151;color:#ffc6c6}
+.composer{display:flex;align-items:flex-end;gap:8px;padding:10px;background:#1a2230;border:1px solid #ffffff16;border-radius:22px}
+textarea{flex:1;resize:none;max-height:120px;border:0;outline:0;background:transparent;color:#fff;font:inherit;padding:10px;line-height:1.5}textarea::placeholder{color:#8290a3}
+button{width:44px;height:44px;border:0;border-radius:15px;font-size:19px;cursor:pointer}.mic{background:#303d50;color:white}.mic.listening{background:#a33d4b;animation:pulse 1s infinite}.send{background:#d5a85c;color:#17120a;font-weight:800}button:disabled{opacity:.5}
+footer{text-align:center;color:#78869a;font-size:11px;padding:10px 0 2px}@keyframes pulse{50%{box-shadow:0 0 0 7px #a33d4b33}}
