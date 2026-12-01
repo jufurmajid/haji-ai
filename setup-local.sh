@@ -24,7 +24,7 @@ fi
 
 echo "== بناء محرك الذكاء الاصطناعي (قد يستغرق وقتاً) =="
 cd "$LLAMA_DIR"
-cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF -DLLAMA_BUILD_SERVER=ON
+cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF -DLLAMA_BUILD_SERVER=ON -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_USE_PREBUILT_UI=OFF
 cmake --build build --target llama-server -j1
 
 mkdir -p "$MODEL_DIR"
